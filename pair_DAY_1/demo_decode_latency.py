@@ -10,6 +10,8 @@ import torch
 import time
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
+import utils.transport
+import utils.session
 def profile_inference(model, tokenizer, prompt, max_new_tokens):
     """
     Profile actual inference to measure prefill and decode phases separately.
